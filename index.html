@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luciana — Compagne IA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient"></div>
+  <main class="app">
+    <aside class="profile">
+      <div class="avatar-wrap">
+        <div class="aura"></div>
+        <div class="avatar" role="img" aria-label="Luciana">
+          <div class="hair back"></div>
+          <div class="face">
+            <div class="brows"><i></i><i></i></div>
+            <div class="eyes"><i></i><i></i></div>
+            <div class="nose"></div>
+            <div class="smile"></div>
+          </div>
+          <div class="hair front left"></div>
+          <div class="hair front right"></div>
+        </div>
+      </div>
+      <div class="status"><span></span> Luciana est là</div>
+      <h1>Luciana</h1>
+      <p class="mood">Douce · Joyeuse · Empathique</p>
+    </aside>
+
+    <section class="chat-panel">
+      <header>
+        <div>
+          <strong>Conversation avec Luciana</strong>
+          <small id="modeLabel">Mode chaleureux</small>
+        </div>
+        <button id="clearBtn" class="icon-btn" title="Effacer la conversation" aria-label="Effacer">↻</button>
+      </header>
+
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="message luciana">
+          <div class="bubble">Salut toi 😊 Je suis Luciana. Comment tu te sens aujourd’hui ?</div>
+        </div>
+      </div>
+
+      <form id="chatForm" class="composer">
+        <input id="messageInput" type="text" maxlength="1000" placeholder="Écris à Luciana…" autocomplete="off" required />
+        <button type="submit" aria-label="Envoyer">➤</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
